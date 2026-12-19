@@ -1,3 +1,26 @@
+- title: Experience
+  type: time_table
+  contents:
+    - title: AI Engineer
+      institution: Taiwan Semiconductor Manufacturing Company (TSMC), Hsinchu, Taiwan
+      year: Mar. 2026 - Present
+      description:
+        - Designed and deployed domain-specific LLM agents tailored for semiconductor manufacturing workflows, automating complex decision-making and operational processes.
+        - Developed an end-to-end agent evaluation framework to benchmark multi-turn trajectory execution, tool invocation accuracy, and task completion robustness.
+        - Engineered an agent guardrail system to enforce safety constraints, input validation, and secure output moderation for mission-critical enterprise applications.
+    - title: Research Assistant
+      institution: <a href="https://biic.ee.nthu.edu.tw/biicers.php">Behavioral Informatics &amp; Interaction Computation (BIIC) Lab</a>, National Tsing Hua University, Taiwan
+      year: Nov. 2024 - Aug. 2025
+      description:
+        - Collaborated on industry-academic joint research projects applying machine learning to signal processing and healthcare challenges.
+        - Mentored graduate students on research methodology, deep learning architectures, and experimental design.
+    - title: Visiting Researcher
+      institution: <a href="https://lab-msp.com/">Multimodal Signal Processing (MSP) Lab</a>, The University of Texas at Dallas, USA
+      year: Apr. 2024 - Sep. 2024
+      description:
+        - Advised by Prof. <a href="https://carlosbusso.com/">Carlos Busso</a>.
+        - Proposed a shared self-supervised speech representation framework integrating speech enhancement and speech emotion recognition, achieving a 1.8% improvement in F1-Macro score without compromising enhancement performance.
+
 - title: Education
   type: time_table
   contents:
@@ -6,24 +29,24 @@
       year: Feb. 2022 - Nov. 2024
       description:
         - Advised by Prof. <a href="https://biic.ee.nthu.edu.tw/biicers.php">Chi-Chun (Jeremy) Lee</a>.
+        - "Research field: Multitask Learning, Multimodal Learning, Generative Models, Speech and Language Processing."
     - title: Bachelor of Power Mechanical Engineering (Minor in Electrical Engineering)
       institution: National Tsing Hua University, Hsinchu, Taiwan
       year: Sep. 2017 - Jan. 2022
 
-- title: Experience
-  type: time_table
+- title: Honors and Awards
+  type: list
   contents:
-    - title: Visiting Researcher
-      institution: <a href="https://lab-msp.com/">Multimodal Signal Processing (MSP) Lab</a>, The University of Texas at Dallas
-      year: Apr. 2024 - Sep. 2024
-      description:
-        - Advised by Prof. <a href="https://carlosbusso.com/">Carlos Busso</a>.
+    - <strong>IEEE ICASSP 2025 Conference Travel Grant</strong> — IEEE Signal Processing Society
+    - <strong>Student International Visiting Scholarship Award 2024</strong> — National Tsing Hua University
+    - <strong>College Student Research Fellowship</strong> — Ministry of Science and Technology (MOST)
+    - <strong>Japan Formula SAE 2020, 9th Place</strong> — Society of Automotive Engineers
 
 - title: Professional Services
   type: list
-  contents:  
+  contents:
     - <strong>Journal Reviewer:</strong><ul>
-        <li>IEEE Transactions on Audio, Speech and Language Processing (TASLP)</li>
+        <li>IEEE/ACM Transactions on Audio, Speech, and Language Processing (TASLP)</li>
         <li>IEEE Journal of Biomedical and Health Informatics (JBHI)</li>
         <li>Transactions on Machine Learning Research (TMLR)</li>
         <li>APSIPA Transactions on Signal and Information Processing</li>

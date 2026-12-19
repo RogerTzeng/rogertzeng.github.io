@@ -32,10 +32,31 @@ $grey-900: #212529;
 $white-color: #ffffff !default;
 $black-color: #000000 !default;
 
+// Anthropic editorial palette
+$anthropic-ivory: #faf9f5 !default;
+$anthropic-parchment: #f2f0e8 !default;
+$anthropic-parchment-hover: #eae7dc !default;
+$anthropic-ink: #141413 !default;
+$anthropic-ink-soft: #3d3c38 !default;
+$anthropic-stone: #66655f !default;
+$anthropic-border: #e4e2d8 !default;
+$anthropic-terracotta: #c46342 !default;
+$anthropic-terracotta-hover: #a74e30 !default;
+$anthropic-terracotta-fill: #d97757 !default;
+
+$anthropic-dark-bg: #141413 !default;
+$anthropic-dark-surface: #1e1e1c !default;
+$anthropic-dark-surface-hover: #262522 !default;
+$anthropic-dark-ink: #faf9f5 !default;
+$anthropic-dark-stone: #a3a199 !default;
+$anthropic-dark-border: #2c2b28 !default;
+$anthropic-dark-terracotta: #e08667 !default;
+$anthropic-dark-terracotta-hover: #ec9f84 !default;
+
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
-$code-bg-color-dark: #2c3237 !default;
+$code-bg-color-light: rgba($anthropic-terracotta-fill, 0.09);
+$code-bg-color-dark: #252421 !default;
 
 // Font awesome location
 $fa-font-path: "../webfonts";

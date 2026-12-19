@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
-description: 
+title: Publications
+description: Peer-reviewed journal articles and conference proceedings in speech processing, emotion recognition, and biosignal analysis.
 nav: true
 nav_order: 2
 ---

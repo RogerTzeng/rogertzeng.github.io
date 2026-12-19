@@ -6,29 +6,33 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{$white-color};
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --global-bg-color: #{$anthropic-ivory};
+  --global-bg-translucent: rgba(250, 249, 245, 0.88);
+  --global-surface-color: #{$anthropic-parchment};
+  --global-surface-hover: #{$anthropic-parchment-hover};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
-  --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{$white-color};
-  --global-highlight-color: #{$red-color-dark};
-  --global-back-to-top-bg-color: rgba(
-    #{color.channel($black-color, "red", $space: rgb)},
-    #{color.channel($black-color, "green", $space: rgb)},
-    #{color.channel($black-color, "blue", $space: rgb)},
-    0.4
-  );
-  --global-back-to-top-text-color: #{$white-color};
-  --global-newsletter-bg-color: #{$white-color};
-  --global-newsletter-text-color: #{$black-color};
+  --global-text-color: #{$anthropic-ink};
+  --global-text-color-soft: #{$anthropic-ink-soft};
+  --global-text-color-light: #{$anthropic-stone};
+  --global-theme-color: #{$anthropic-terracotta};
+  --global-hover-color: #{$anthropic-terracotta-hover};
+  --global-hover-text-color: #{$anthropic-ivory};
+  --global-accent-fill: #{$anthropic-terracotta-fill};
+  --global-footer-bg-color: #{$anthropic-ivory};
+  --global-footer-text-color: #{$anthropic-stone};
+  --global-footer-link-color: #{$anthropic-ink};
+  --global-distill-app-color: #{$anthropic-stone};
+  --global-divider-color: #{$anthropic-border};
+  --global-card-bg-color: #{$anthropic-ivory};
+  --global-highlight-color: #{$anthropic-terracotta};
+  --global-back-to-top-bg-color: #{$anthropic-ink};
+  --global-back-to-top-text-color: #{$anthropic-ivory};
+  --global-newsletter-bg-color: #{$anthropic-parchment};
+  --global-newsletter-text-color: #{$anthropic-ink};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -78,28 +82,29 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{$grey-color-dark};
+  --global-bg-color: #{$anthropic-dark-bg};
+  --global-bg-translucent: rgba(20, 20, 19, 0.88);
+  --global-surface-color: #{$anthropic-dark-surface};
+  --global-surface-hover: #{$anthropic-dark-surface-hover};
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
-  --global-back-to-top-bg-color: rgba(
-    #{color.channel($white-color, "red", $space: rgb)},
-    #{color.channel($white-color, "green", $space: rgb)},
-    #{color.channel($white-color, "blue", $space: rgb)},
-    0.5
-  );
-  --global-back-to-top-text-color: #{$black-color};
-  --global-newsletter-bg-color: #{$grey-color-light};
-  --global-newsletter-text-color: #{$grey-color-dark};
+  --global-text-color: #{$anthropic-dark-ink};
+  --global-text-color-soft: #d7d5cc;
+  --global-text-color-light: #{$anthropic-dark-stone};
+  --global-theme-color: #{$anthropic-dark-terracotta};
+  --global-hover-color: #{$anthropic-dark-terracotta-hover};
+  --global-hover-text-color: #{$anthropic-dark-bg};
+  --global-accent-fill: #{$anthropic-dark-terracotta};
+  --global-footer-bg-color: #{$anthropic-dark-bg};
+  --global-footer-text-color: #{$anthropic-dark-stone};
+  --global-footer-link-color: #{$anthropic-dark-ink};
+  --global-distill-app-color: #{$anthropic-dark-stone};
+  --global-divider-color: #{$anthropic-dark-border};
+  --global-card-bg-color: #{$anthropic-dark-surface};
+  --global-highlight-color: #{$anthropic-dark-terracotta};
+  --global-back-to-top-bg-color: #{$anthropic-dark-surface-hover};
+  --global-back-to-top-text-color: #{$anthropic-dark-ink};
+  --global-newsletter-bg-color: #{$anthropic-dark-surface};
+  --global-newsletter-text-color: #{$anthropic-dark-ink};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;

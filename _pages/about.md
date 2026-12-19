@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-# subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: AI Engineer at TSMC · LLM Agents & Multimodal AI
 
 profile:
   align: right
@@ -16,9 +16,11 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-I am a Master’s student at National Tsing Hua University (College of Semiconductor Research), advised by Prof. [Chi-Chun (Jeremy) Lee](https://biic.ee.nthu.edu.tw/biicers.php). During my master’s studies, I also visited Prof. [Carlos Busso](https://www.carlosbusso.com/)’s [Multimodal Speech Processing (MSP) Lab](https://lab-msp.com/) at The University of Texas at Dallas.
+I am an AI Engineer at Taiwan Semiconductor Manufacturing Company (TSMC), where I build domain-specific LLM agents, end-to-end agent evaluation frameworks, and safety guardrail systems for semiconductor manufacturing workflows.
 
-My work focuses on `emotion recognition` and `biosignal analysis`, with an emphasis on reducing aliasing introduced by front-end deep-learning preprocessing to improve downstream performance. In parallel, I develop human-in-the-loop generative components that enable targeted intervention in model outputs, increasing transparency and user trust. Broadly, I’m interested in `multi-task learning` and `multimodal interaction`.
+Previously, I earned my M.S. from the College of Semiconductor Research at National Tsing Hua University (NTHU) and worked as a Research Assistant at the [Behavioral Informatics & Interaction Computation (BIIC) Lab](https://biic.ee.nthu.edu.tw/biicers.php) under Prof. [Chi-Chun (Jeremy) Lee](https://biic.ee.nthu.edu.tw/biicers.php). During my graduate studies, I also visited Prof. [Carlos Busso](https://www.carlosbusso.com/)’s [Multimodal Signal Processing (MSP) Lab](https://lab-msp.com/) at The University of Texas at Dallas.
+
+My academic research centers on noise-robust speech emotion recognition, biosignal analysis, multi-task learning, and multimodal interaction—spanning shared self-supervised speech representations, mixture-of-experts architectures, and clinical audio enhancement.
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 

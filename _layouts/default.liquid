@@ -17,6 +17,9 @@
 
   <!-- Body -->
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+    <!-- Subtle interactive Japanese water-line background -->
+    <canvas id="water-ripples-bg" aria-hidden="true"></canvas>
+
     <!-- Header -->
     {% include header.liquid %}
 
@@ -52,5 +55,6 @@
 
     <!-- JavaScripts -->
     {% include scripts.liquid %}
+    <script defer src="{{ '/assets/js/water-ripples.js' | relative_url | bust_file_cache }}"></script>
   </body>
 </html>

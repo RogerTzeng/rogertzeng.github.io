@@ -2,77 +2,86 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
   <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+    <section class="editorial-hero" aria-labelledby="hero-name">
+      <div class="editorial-hero__content">
+        <h1 id="hero-name" class="editorial-hero__title">
+          {% if site.title == 'blank' %}
+            {{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}
           {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
+            {{ site.title }}
           {% endif %}
-          {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
+        </h1>
+        {% if page.subtitle %}
+          <p class="editorial-hero__role">{{ page.subtitle }}</p>
         {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-        <!-- Social -->
-        {% if page.social %}
-          <div class="social">
-            <div class="contact-icons">{% include social.liquid %}</div>
 
-            <div class="contact-note">{{ site.contact_note }}</div>
-          </div>
-        {% endif %}
+        <div class="editorial-hero__bio">{{ content }}</div>
+
+        <div class="editorial-hero__actions">
+          <a class="editorial-btn editorial-btn--primary" href="{{ '/publications/' | relative_url }}">View publications</a>
+          <a class="editorial-btn editorial-btn--secondary" href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
+        </div>
       </div>
-    {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+      {% if page.profile %}
+        <div class="editorial-hero__media">
+          {% if page.profile.image %}
+            <div class="editorial-hero__portrait">
+              {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+              {% capture sizes %}(min-width: 768px) 260px, 220px{% endcapture %}
+              {%
+                include figure.liquid loading="eager" path=profile_image_path class="img-fluid" sizes=sizes alt="Portrait of Jing-Tong (Roger) Tzeng"
+                cache_bust=true
+              %}
+            </div>
+          {% endif %}
+          {% if page.profile.more_info %}
+            <div class="more-info">{{ page.profile.more_info }}</div>
+          {% endif %}
+          {% if page.social %}
+            <div class="editorial-hero__social">
+              <div class="contact-icons">{% include social.liquid %}</div>
+              {% if site.contact_note %}
+                <div class="contact-note">{{ site.contact_note }}</div>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+    </section>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
+      <section class="editorial-section">
+        <div class="editorial-section__header">
+          <h2>News</h2>
+          <a class="editorial-section__link" href="{{ '/news/' | relative_url }}">All news</a>
+        </div>
+        {% include news.liquid limit=true %}
+      </section>
     {% endif %}
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
+      <section class="editorial-section">
+        <div class="editorial-section__header">
+          <h2>Latest posts</h2>
+          <a class="editorial-section__link" href="{{ '/blog/' | relative_url }}">All posts</a>
+        </div>
+        {% include latest_posts.liquid %}
+      </section>
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
+      <section class="editorial-section" aria-labelledby="selected-publications-heading">
+        <div class="editorial-section__header">
+          <h2 id="selected-publications-heading">Selected publications</h2>
+          <a class="editorial-section__link" href="{{ '/publications/' | relative_url }}">All publications</a>
+        </div>
+        {% include selected_papers.liquid %}
+      </section>
     {% endif %}
-
-    
-
   </article>
 </div>
