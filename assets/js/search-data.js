@@ -4,21 +4,21 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-cv",
-          title: "cv",
-          description: "",
+          title: "CV",
+          description: "Education, research appointments, and academic service.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
         },{id: "nav-publications",
-          title: "publications",
-          description: "",
+          title: "Publications",
+          description: "Peer-reviewed journal articles and conference proceedings in speech processing, emotion recognition, and biosignal analysis.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
