@@ -54,7 +54,10 @@ a {
   color: var(--global-theme-color);
   text-underline-offset: 0.2em;
   text-decoration-thickness: 1px;
-  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+  transition:
+    color 0.16s ease,
+    border-color 0.16s ease,
+    background-color 0.16s ease;
 
   &:hover {
     color: var(--global-hover-color);
@@ -176,7 +179,9 @@ footer.fixed-bottom {
   height: 36px;
   border-radius: 999px;
   color: var(--global-text-color-light);
-  transition: background-color 0.16s ease, color 0.16s ease;
+  transition:
+    background-color 0.16s ease,
+    color 0.16s ease;
 
   &:hover {
     background-color: var(--global-surface-color);
@@ -206,7 +211,10 @@ footer.fixed-bottom {
   border-radius: 999px;
   text-decoration: none !important;
   border: 1px solid transparent;
-  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  transition:
+    background-color 0.16s ease,
+    color 0.16s ease,
+    border-color 0.16s ease;
 
   &--primary {
     background-color: var(--global-text-color);
@@ -348,7 +356,10 @@ footer.fixed-bottom {
       border: 1px solid var(--global-divider-color);
       color: var(--global-text-color-light);
       text-decoration: none;
-      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+      transition:
+        background-color 0.16s ease,
+        border-color 0.16s ease,
+        color 0.16s ease;
 
       i {
         line-height: 1;

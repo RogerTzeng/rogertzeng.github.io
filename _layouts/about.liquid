@@ -7,7 +7,9 @@ layout: default
       <div class="editorial-hero__content">
         <h1 id="hero-name" class="editorial-hero__title">
           {% if site.title == 'blank' %}
-            {{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}
+            {{ site.first_name -}}
+            {%- if site.middle_name %} {{ site.middle_name }}{% endif %}
+            {{ site.last_name }}
           {% else %}
             {{ site.title }}
           {% endif %}

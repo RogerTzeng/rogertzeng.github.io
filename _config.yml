@@ -4,7 +4,7 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Jing-Tong (Roger)
-middle_name: 
+middle_name:
 last_name: Tzeng
 email: roger37890426@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
@@ -64,7 +64,6 @@ serve_og_meta: false # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
 og_image: # The site-wide (default for all links) Open Graph preview image
 
-
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
@@ -85,8 +84,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Jing-Tong (Roger) Tzeng # blog_name will be displayed in your blog page
-blog_description: 
-permalink: 
+blog_description:
+permalink:
 lsi: false # produce an index for related posts
 
 # Pagination

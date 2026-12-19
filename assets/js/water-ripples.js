@@ -80,9 +80,7 @@
       var bandWave = 0.5 + 0.5 * Math.sin(r * 0.55 + t * 0.2);
       var alpha = dark ? 0.035 + bandWave * 0.038 : 0.045 + bandWave * 0.045;
 
-      ctx.strokeStyle = dark
-        ? "rgba(222, 216, 202, " + alpha.toFixed(4) + ")"
-        : "rgba(128, 122, 110, " + alpha.toFixed(4) + ")";
+      ctx.strokeStyle = dark ? "rgba(222, 216, 202, " + alpha.toFixed(4) + ")" : "rgba(128, 122, 110, " + alpha.toFixed(4) + ")";
       ctx.lineWidth = r % 3 === 0 ? 1.15 : 0.85;
 
       ctx.beginPath();
